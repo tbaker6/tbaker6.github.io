@@ -2,7 +2,7 @@
 const SITE = {
   name: "Tom Baker",
   role: "Undergraduate Mathematics Student at the University of Warwick",
-  email: "you@university.edu",
+  email: "tom.w.baker@warwick.ac.uk",
   photo: "profile.jpg", // name of your photo file, or "" for no photo
   pages: [["research","Research"],["cv","CV"],["interests","Interests"],["notes","Notes"],["tutoring","Tutoring"]]
 };
