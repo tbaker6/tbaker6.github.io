@@ -56,8 +56,4 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
-.figures{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
-.figures figure{margin:0}
-.figures img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
-.figures figcaption{margin-top:.5rem;color:var(--muted);font-size:.9rem;line-height:1.4}
-@media (max-width:560px){.figures{grid-template-columns:1fr}}
+
