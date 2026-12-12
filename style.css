@@ -51,3 +51,4 @@ h3{font-weight:600;font-size:1.2rem;margin:0}
 .figures img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
 .figures figcaption{margin-top:.5rem;color:var(--muted);font-size:.9rem;line-height:1.4}
 @media (max-width:560px){.figures{grid-template-columns:1fr}}
+main img{max-width:100%;height:auto}
