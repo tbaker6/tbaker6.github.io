@@ -44,3 +44,10 @@ h3{font-weight:600;font-size:1.2rem;margin:0}
   .cv{grid-template-columns:1fr;gap:0}.cv dd{margin-bottom:1rem}
 }
 @media print{.side,.btn{display:none}.shell{display:block;padding:0}body{background:#fff;color:#000}a{color:#000}}
+
+
+.figures{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
+.figures figure{margin:0}
+.figures img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.figures figcaption{margin-top:.5rem;color:var(--muted);font-size:.9rem;line-height:1.4}
+@media (max-width:560px){.figures{grid-template-columns:1fr}}
